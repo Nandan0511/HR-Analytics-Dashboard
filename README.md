@@ -33,7 +33,7 @@ The dashboard provides insights into workforce demographics, employee distributi
 
 ## Dashboard Preview
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.jpeg)
 
 ## Author
 
